@@ -1,8 +1,8 @@
 <pre>
 ╔════════════════════════════════ Hi there ════════════════════════════════╗  Saqlain Abbas
 ║                                                                          ║  ┣━━ Currently
-║ AI Engineer · Full-Stack Developer · CTO at VIYLSA                       ║  ┃   ┣━━ CTO & Co-founder @ VIYLSA
-║ Building from Skardu, Pakistan.                                          ║  ┃   ┗━━ Freelance @ Habfract (Tauri 2.0)
+║ AI Engineer · Full-Stack Developer · CTO at VIYLSA                       ║  ┃   ┣━━ CTO & Founder @ VIYLSA
+║ Building from Skardu, Pakistan.                                          ║  ┃   ┗━━ Freelance
 ║                                                                          ║  ┣━━ Studying
 ║ I ship native desktop tools in Rust + Tauri, AI tooling                  ║  ┃   ┗━━ BS Artificial Intelligence · NUTECH
 ║ like NetLogo MCP, and full-stack web platforms with                      ║  ┣━━ Stack
