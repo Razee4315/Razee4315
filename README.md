@@ -1,7 +1,7 @@
 <pre>
 ╔════════════════════════════════ Hi there ════════════════════════════════╗  Saqlain Abbas
 ║                                                                          ║  ┣━━ Currently
-║ AI Engineer · Full-Stack Developer · CTO at VIYLSA                       ║  ┃   ┣━━ CTO & Founder @ VIYLSA
+║ AI Engineer · Full-Stack Developer · CTO at VIYLSA                       ║  ┃   ┣━━ CTO & Co-Founder @ VIYLSA
 ║ Building from Skardu, Pakistan.                                          ║  ┃   ┗━━ Freelance
 ║                                                                          ║  ┣━━ Studying
 ║ I ship native desktop tools in Rust + Tauri, AI tooling                  ║  ┃   ┗━━ BS Artificial Intelligence · NUTECH
