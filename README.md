@@ -2,17 +2,17 @@
 ╔════════════════════════════════ Hi there ════════════════════════════════╗  Saqlain Abbas
 ║                                                                          ║  ┣━━ Currently
 ║ AI Engineer · Full-Stack Developer · CTO at VIYLSA                       ║  ┃   ┣━━ CTO & Co-Founder @ VIYLSA (viylsa.app)
-║ Building from Skardu, Pakistan.                                          ║  ┃   ┗━━ Freelance
-║                                                                          ║  ┣━━ Studying
-║ I ship native desktop tools in Rust + Tauri, AI tooling                  ║  ┃   ┗━━ BS Artificial Intelligence · NUTECH
-║ like NetLogo MCP, and full-stack web apps for clients                    ║  ┣━━ Stack
-║ with React, Next.js, FastAPI and PostgreSQL.                             ║  ┃   ┣━━ Rust · Tauri · TypeScript
-║                                                                          ║  ┃   ┣━━ React · Next.js · FastAPI
-║ Open to remote roles, freelance and contract work.                       ║  ┃   ┣━━ Python · Node.js · PostgreSQL
-║                                                                          ║  ┃   ┗━━ OpenAI · Claude · Gemini · Ollama
-║ Portfolio:  saqlainabbas.me                                              ║  ┗━━ Connect
-║ Book call:  calendly.com/saqlainrazee/30min                              ║      ┣━━ linkedin.com/in/saqlainrazee
-║ Email:      saqlainrazee@gmail.com                                       ║      ┣━━ calendly.com/saqlainrazee/30min
+║                                                                          ║  ┃   ┗━━ Freelance
+║ I ship native desktop tools in Rust + Tauri, AI tooling                  ║  ┣━━ Studying
+║ like NetLogo MCP, and full-stack web apps for clients                    ║  ┃   ┗━━ BS Artificial Intelligence · NUTECH
+║ with React, Next.js, FastAPI and PostgreSQL.                             ║  ┣━━ Stack
+║                                                                          ║  ┃   ┣━━ Rust · Tauri · TypeScript
+║ Open to remote roles, freelance and contract work.                       ║  ┃   ┣━━ React · Next.js · FastAPI
+║                                                                          ║  ┃   ┣━━ Python · Node.js · PostgreSQL
+║ Portfolio:  saqlainabbas.me                                              ║  ┃   ┗━━ OpenAI · Claude · Gemini · Ollama
+║ Book call:  calendly.com/saqlainrazee/30min                              ║  ┗━━ Connect
+║ Email:      saqlainrazee@gmail.com                                       ║      ┣━━ linkedin.com/in/saqlainrazee
+║                                                                          ║      ┣━━ calendly.com/saqlainrazee/30min
 ║                                                                          ║      ┗━━ saqlainrazee@gmail.com
 ╚══════════════════════════════════════════════════════════════════════════╝
 </pre>
