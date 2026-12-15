@@ -6,8 +6,8 @@
 ║                                                                          ║  ┣━━ Studying
 ║ I ship native desktop tools in Rust + Tauri, AI tooling                  ║  ┃   ┗━━ BS Artificial Intelligence · NUTECH
 ║ like NetLogo MCP, and full-stack web platforms with                      ║  ┣━━ Stack
-║ React, Next.js, FastAPI, and Django.                                     ║  ┃   ┣━━ Rust · Tauri · TypeScript
-║                                                                          ║  ┃   ┣━━ React · Next.js · FastAPI · Django
+║ React, Next.js and FastAPI.                                              ║  ┃   ┣━━ Rust · Tauri · TypeScript
+║                                                                          ║  ┃   ┣━━ React · Next.js · FastAPI
 ║ Open to freelance and contract work alongside.                           ║  ┃   ┣━━ Python · Node.js · PostgreSQL
 ║                                                                          ║  ┃   ┗━━ OpenAI · Claude · Gemini · Ollama
 ║ Portfolio:  saqlainabbas.app                                             ║  ┗━━ Connect
